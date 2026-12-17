@@ -1,0 +1,18 @@
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+
+# Python
+__pycache__/
+*.pyc
+
+# 本机私有配置
+.claude/settings.local.json
+.claude/worktrees/
+.env
+.env.*
+
+# 代码索引（各自本地生成）
+.gitnexus/
+.codegraph/
